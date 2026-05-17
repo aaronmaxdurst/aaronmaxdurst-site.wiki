@@ -1,7 +1,26 @@
-### Welcome to the aaronmaxdurst-site wiki!
 
-aaronmaxdurst.de is a website by Aaron Maximilian Durstewitz / Ahorndurst , provided by Github.
+# Aaron Maximilian Durstewitz | Ahorndurst
 
-history:
-_- version 1: 29.04.2026_
-_- version 2: 15.05.2026_
+Offizielle Portfolio-Website von Aaron Maximilian Durstewitz (Ahorndurst).
+
+## Inhalte
+
+- Musikprojekte
+- Künstlerportfolio
+- Experimente & Learning-Out-Loud-Projekte
+- Webentwicklung
+- Kreative Arbeiten
+
+## Technologien
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+
+## history
+ - version 1: 29.04.2026
+ - version 2: 15.05.2026
+
+## Website
+
+https://aaronmaxdurst.de
